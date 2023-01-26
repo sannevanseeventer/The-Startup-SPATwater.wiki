@@ -6,7 +6,7 @@ Ik heb geprobeerd gestructureerd te werken met een nette structuur in de code do
 
 ```html
 
-
+  <!--===== TEAM SECTION ======-->
         <section class="team" id="team">
             <h2 class="team__title">Team</h2>
 
