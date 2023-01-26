@@ -51,7 +51,7 @@ In deze Userflow schets wordt duidelijk waar je op kan klikken en hoe je de webs
 <h4> Mobiel </h4>
 <br>
 
-![bg_illu](https://user-images.githubusercontent.com/112857444/214844060-846bad0a-61cb-4171-a330-25f716f96d2b.png)
+![backgipad](https://user-images.githubusercontent.com/112857444/214844462-63b9738b-e82a-4590-83b6-5423134f8d34.png)
 
 <br>
 <br>
