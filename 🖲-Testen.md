@@ -5,3 +5,9 @@ Ik heb een Lighthouse test uitgevoerd op de website en deze geeft een percentage
 
 <img width="332" alt="Schermafbeelding 2023-01-26 om 13 54 02" src="https://user-images.githubusercontent.com/112857444/214840753-6890534a-fc5c-47a1-980c-e53218bf7026.png">
 
+Ik heb het contrast getest bij de belangrijkste informatieve teksten en het contrast daarvoor is gelukkig optimaal. 
+<br>
+<br>
+
+<img width="1037" alt="Schermafbeelding 2023-01-26 om 13 56 36" src="https://user-images.githubusercontent.com/112857444/214841392-4e52d1c6-b3ba-4844-b3c5-0593193552ea.png">
+
