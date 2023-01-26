@@ -59,6 +59,7 @@ In deze Userflow schets wordt duidelijk waar je op kan klikken en hoe je de webs
 <h4> Desktop </h4>
 <br>
 
-![boggerscreen](https://user-images.githubusercontent.com/112857444/214844062-af8372a1-66bf-4954-af03-c3b2a426e8a9.png)
+![boggerscreen](https://user-images.githubusercontent.com/112857444/214846049-0f9c7859-8f48-4e3b-86be-fbdbdbf0d888.png)
+
 
 
