@@ -1,0 +1,6 @@
+<h3> Lighthouse </h3>
+Ik heb een Lighthouse test uitgevoerd op de website en deze geeft een percentage van 97% aan. Het liefst zie je natuurlijk 100%. Het is geen 100%, omdat de kleuren die gebruik voor titels en buttons te weinig contrast hebben. Dit heb ik voorgelegd aan de opdrachtgever met de vraag of ik de kleuren wat donkerder mocht maken voor een beter toegankelijkheid, maar de opdrachtgever wilde dit liever niet, omdat deze kleur ook voorkomt in het logo. Ik heb het daarom zo gelaten, maar heb ze wel geadviseerd om er nog even over na te denken. Vaak is het namelijk maar een kleine aanpassing en zie je haast geen verschil. 
+<br>
+<br>
+
+<img width="335" alt="Schermafbeelding 2023-01-26 om 13 49 43" src="https://user-images.githubusercontent.com/112857444/214840425-24cabb33-7101-4ba3-b309-a42473c64291.png">
