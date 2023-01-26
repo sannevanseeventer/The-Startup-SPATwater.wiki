@@ -16,11 +16,14 @@ Ik ben toen uiteindelijk bij de volgende schets uitgekomen:
 
 ![SPATwater-2](https://user-images.githubusercontent.com/112857444/214818018-805f7d43-c983-4f55-a28d-b9d7b2b60352.jpg)
 
-Over deze illustratie waren de mannen erg enthousiast en daarom ben ik deze verder gaan uitwerken in een breakdownschets en op meerdere formaten schermen. 
+Over deze illustratie waren de mannen erg enthousiast en daarom ben ik deze verder gaan uitwerken op meerdere formaten schermen. 
 
 ![SPATwater-4](https://user-images.githubusercontent.com/112857444/214818694-f50a76a7-750c-45e6-9c2a-aaf5bd2f867b.jpg)
 
 <h4> Breakdownschets </h4>
+<br>
+<br>
+
 ![SPATwater-3](https://user-images.githubusercontent.com/112857444/214818745-b795d598-d44c-46e7-aa06-cbe0eff61380.jpg)
 
 
