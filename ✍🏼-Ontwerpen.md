@@ -1,6 +1,6 @@
 Toen ik de briefing van SPATwater had gekregen, had ik gelijk een leuk idee in mijn hoofd die ik meteen ben gaan schetsen. Ik ben begonnen met het schetsen van de homepage. Hier wilde ik heel graag een parallax in verwerken.
 
-<h4> Schetsen </h4>
+<h3> Schetsen </h3>
 Mijn eerste idee was een mooie illustratie van water met bergen, en als de gebruiker scrollt zakt de tekst naar beneden, schuiven de bergen in het water uit het scherm en zakt de tekst in de bodem. In de volgende schets zie je dit idee:
 <br>
 <br>
@@ -21,7 +21,7 @@ Over deze illustratie waren de mannen erg enthousiast en daarom ben ik deze verd
 
 ![SPATwater-4](https://user-images.githubusercontent.com/112857444/214818694-f50a76a7-750c-45e6-9c2a-aaf5bd2f867b.jpg)
 
-<h4> Breakdownschets </h4>
+<h3> Breakdownschets </h3>
 <br>
 <br>
 
@@ -36,7 +36,7 @@ Hierna ben ik de meerdere schermen gaan schetsen:
 
 ![SPATwater-7](https://user-images.githubusercontent.com/112857444/214826200-c211ea27-e6cc-4d20-bf11-8b6e5c433e82.jpg)
 
-<h4> Userflow </h4>
+<h3> Userflow </h3>
 In deze Userflow schets wordt duidelijk waar je op kan klikken en hoe je de website kan doorlopen met de belangrijkste interacties:
 <br>
 <br>
