@@ -2,9 +2,11 @@ Toen ik de briefing van SPATwater had gekregen, had ik gelijk een leuk idee in m
 
 <h4> Schetsen </h4>
 Mijn eerste idee was een mooie illustratie van water met bergen, en als de gebruiker scrollt zakt de tekst naar beneden, schuiven de bergen in het water uit het scherm en zakt de tekst in de bodem. In de volgende schets zie je dit idee:
- 
+<br>
+
 ![SPATwater-8](https://user-images.githubusercontent.com/112857444/214817096-3c5b8916-cbea-4e3f-8126-dfc3cee76103.jpg)
 
+<br>
 Als feedback op deze schets kreeg ik dat het een heel leuk idee was, maar dat er meer stad, dorpjes, boerderij in voor moesten komen, omdat dat voornamelijk ook is waar SPATwater zich op richt. 
 
 Ik ben toen uiteindelijk bij de volgende schets uitgekomen: 
@@ -25,7 +27,7 @@ Hierna ben ik de meerdere schermen gaan schetsen:
 
 ![SPATwater-7](https://user-images.githubusercontent.com/112857444/214826200-c211ea27-e6cc-4d20-bf11-8b6e5c433e82.jpg)
 
-<h4> Userflow <h4>
+<h4> Userflow </h4>
 In deze Userflow schets wordt duidelijk waar je op kan klikken en hoe je de website kan doorlopen met de belangrijkste interacties:
 
 ![SPATwater-6](https://user-images.githubusercontent.com/112857444/214827244-3fc44031-cdc3-46f6-9f8a-d74bf438a65b.png)
