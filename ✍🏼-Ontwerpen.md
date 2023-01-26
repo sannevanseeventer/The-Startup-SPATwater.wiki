@@ -9,7 +9,8 @@ Mijn eerste idee was een mooie illustratie van water met bergen, en als de gebru
 
 <br>
 Als feedback op deze schets kreeg ik dat het een heel leuk idee was, maar dat er meer stad, dorpjes, boerderij in voor moesten komen, omdat dat voornamelijk ook is waar SPATwater zich op richt. 
-
+<br>
+<br>
 Ik ben toen uiteindelijk bij de volgende schets uitgekomen: 
 <br>
 <br>
@@ -20,7 +21,7 @@ Over deze illustratie waren de mannen erg enthousiast en daarom ben ik deze verd
 
 ![SPATwater-4](https://user-images.githubusercontent.com/112857444/214818694-f50a76a7-750c-45e6-9c2a-aaf5bd2f867b.jpg)
 
-<h4> Breakdownschets </h4>
+<h4> Breakdownschetsen: </h4>
 <br>
 <br>
 
