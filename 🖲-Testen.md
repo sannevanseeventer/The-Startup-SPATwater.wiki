@@ -3,4 +3,5 @@ Ik heb een Lighthouse test uitgevoerd op de website en deze geeft een percentage
 <br>
 <br>
 
-<img width="335" alt="Schermafbeelding 2023-01-26 om 13 49 43" src="https://user-images.githubusercontent.com/112857444/214840629-071261a5-b11b-4e4c-90cb-b671b1e33075.png">
+<img width="332" alt="Schermafbeelding 2023-01-26 om 13 54 02" src="https://user-images.githubusercontent.com/112857444/214840753-6890534a-fc5c-47a1-980c-e53218bf7026.png">
+
