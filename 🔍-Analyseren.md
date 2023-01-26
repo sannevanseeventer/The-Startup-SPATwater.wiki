@@ -1,5 +1,5 @@
 <h3>Opdracht</h3>
-SPATwater wilt een overzichtelijke site waarin duidelijk wordt wat zij doen en wie zij zijn. Omdat de mannen van SPATwater worden gezien als speels en creatief willen zij dit ook graag verwerkt zien in het ontwerp. Het is belangrijk dat de twee onderwerpen waar zij zich op richten naar voren komen: Klimaatadaptatie en KRW. Graag willen zij ook een
+SPATwater wilt een overzichtelijke site waarin duidelijk wordt wat zij doen en wie zij zijn. Omdat de mannen van SPATwater worden gezien als speels en creatief willen zij dit ook graag verwerkt zien in het ontwerp. Het is belangrijk dat de twee onderwerpen waar zij zich op richten naar voren komen: Klimaatadaptatie en Waterkwaliteit. Graag willen zij ook een
 projectpagina, om gemaakte oplossingen te kunnen laten zien.
 
 <h3>Debriefing</h3>
