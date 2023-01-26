@@ -1,3 +1,6 @@
+
+![logotest](https://user-images.githubusercontent.com/112857444/214814523-e7ab7fcf-79e0-417f-bc60-c602ebc76f66.png)
+
 <h3>Opdracht</h3>
 Voor deze sprint is het de bedoeling dat je binnen 3 weken een site oplevert voor een van de opdrachtgevers waar de opleiding een connectie mee heeft. Ik heb gevraagd aan mijn squad leader of ik mocht werken aan een opdracht voor een eigen opdrachtgever en dit is goedgekeurd. Ik maakte mij in het begin wel een beetje zorgen of dit een slimme keuze was, maar uiteindelijk ben ik blij met de keuze.
 <br>
