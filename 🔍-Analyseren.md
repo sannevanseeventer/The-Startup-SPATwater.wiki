@@ -27,12 +27,12 @@ t.vdberg@spatwater.nl<br>
 <br>
 
 <h4>Achtergrondinformatie</h4>
-SPATwateriseenhydrologisch adviesbureau met de missieom met ruimtelijke, slimme data-analysesen een uitvoeringsgerichte aanpak de private ruimte in Nederland toekomstbestendig te maken. SPATwater bestaat uit een nieuwe generatie, enthousiaste hydrologen die met een technische achtergrond nèt wat anders kijken naar ruimtelijke opgaven. Grote ‘waterbommen’ zoals in Limburg zijn niet te voorspellen, dus hoe bereid je mensen en de omgeving waar ze wonen voor op deze klimaatrisico’s? SPATwater voert geen analyse uit zonder handelingsperspectief en kijkt op een creatieve manier naar praktische oplossingen.
+SPATwater is een hydrologisch adviesbureau met de missie om met ruimtelijke, slimme data-analysesen een uitvoeringsgerichte aanpak de private ruimte in Nederland toekomstbestendig te maken. SPATwater bestaat uit een nieuwe generatie, enthousiaste hydrologen die met een technische achtergrond nèt wat anders kijken naar ruimtelijke opgaven. Grote ‘waterbommen’ zoals in Limburg zijn niet te voorspellen, dus hoe bereid je mensen en de omgeving waar ze wonen voor op deze klimaatrisico’s? SPATwater voert geen analyse uit zonder handelingsperspectief en kijkt op een creatieve manier naar praktische oplossingen.
 <br>
 <br>
 
 <h4>Opdrachtomschrijving</h4>
-SPATwater wilt een overzichtelijke site waarin duidelijk wordt wat zij doen en wie zij zijn. Omdat de mannen van SPATwater worden gezien als speelsen creatief willen zij dit ook graag verwerkt zien in het ontwerp. Het is belangrijk dat de twee onderwerpen waar zij zich op richten naar voren komen: Klimaatadaptatie en KRW. Graag willen zij ook een projectpagina, om gemaakte oplossingen te kunnen laten zien.
+SPATwater wilt een overzichtelijke site waarin duidelijk wordt wat zij doen en wie zij zijn. Omdat de mannen van SPATwater worden gezien als speelsen creatief willen zij dit ook graag verwerkt zien in het ontwerp. Het is belangrijk dat de twee onderwerpen waar zij zich op richten naar voren komen: Klimaatadaptatie en Waterkwaliteit. Graag willen zij ook een projectpagina, om gemaakte oplossingen te kunnen laten zien.
 <br>
 <br>
 
@@ -51,7 +51,7 @@ SPATwater wilt het volgende bereiken:<br>
 <br>
 
 <h4>Oplevering</h4>
-Op 26-01-2023 lever ik een volledige en overzichtelijke website op, met een creatief en speels karakter waarbij de 2hoofdrichtlijnen Klimaatadaptatie en Watewrkwaliteit goed naar voren komen. Onderdeel van deze webiste is ook een pagina waar de projecten van SPATwater worden getoond.
+Op 26-01-2023 lever ik een volledige en overzichtelijke website op, met een creatief en speels karakter waarbij de 2 hoofdrichtlijnen Klimaatadaptatie en Waterkwaliteit goed naar voren komen. Onderdeel van deze website is ook een pagina waar de projecten van SPATwater worden getoond.
 <br>
 <br>
 
