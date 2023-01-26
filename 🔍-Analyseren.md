@@ -3,7 +3,6 @@ SPATwater wilt een overzichtelijke site waarin duidelijk wordt wat zij doen en w
 projectpagina, om gemaakte oplossingen te kunnen laten zien.
 
 <h3>Debriefing</h3>
-
 <h4> Algemene informatie </h4>
 Naam: Sanne van Seeventer<br> 
 Aanvraag: 09-01-2023 <br>
