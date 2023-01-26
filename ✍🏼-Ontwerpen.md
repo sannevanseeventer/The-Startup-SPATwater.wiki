@@ -19,3 +19,8 @@ Over deze illustratie waren de mannen erg enthousiast en daarom ben ik deze verd
 
 
 ![SPATwater-5](https://user-images.githubusercontent.com/112857444/214818792-f67e2b4a-d9da-401f-8293-d7eed90ef77c.jpg)
+
+Hierna ben ik de meerdere schermen gaan schetsen: 
+
+![SPATwater-7](https://user-images.githubusercontent.com/112857444/214826200-c211ea27-e6cc-4d20-bf11-8b6e5c433e82.jpg)
+
