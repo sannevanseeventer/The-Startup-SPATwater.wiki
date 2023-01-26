@@ -46,3 +46,19 @@ In deze Userflow schets wordt duidelijk waar je op kan klikken en hoe je de webs
 
 ![SPATwater-6](https://user-images.githubusercontent.com/112857444/214827244-3fc44031-cdc3-46f6-9f8a-d74bf438a65b.png)
 
+<h3> Illustratie digitaal</h3>
+
+<h4> Mobiel </h4>
+<br>
+
+![bg_illu](https://user-images.githubusercontent.com/112857444/214844060-846bad0a-61cb-4171-a330-25f716f96d2b.png)
+
+<br>
+<br>
+
+<h4> Desktop </h4>
+<br>
+
+![boggerscreen](https://user-images.githubusercontent.com/112857444/214844062-af8372a1-66bf-4954-af03-c3b2a426e8a9.png)
+
+
