@@ -9,3 +9,16 @@ Naam: Sanne van Seeventer<br>
 Aanvraag: 09-01-2023 <br>
 Oplevering: 26-01-2023 <br>
 Opdrachtgever: SPATwater
+
+<h4> Contactgegevens </h4>
+Mees van Milligen de Wit<br>
+m.vmilligen@spatwater.nl<br>
+0638089938
+<br>
+Jesse Schoenmakers<br>
+j.schoenmakers@spatwater.nl<br>
+0631979105
+<br>
+Timo van den Berg<br>
+t.vdberg@spatwater.nl<br>
+0611041086
