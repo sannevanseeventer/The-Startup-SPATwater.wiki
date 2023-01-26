@@ -5,7 +5,7 @@ projectpagina, om gemaakte oplossingen te kunnen laten zien.
 <h3>Debriefing</h3>
 
 <h4> Algemene informatie </h4>
-Naam: Sanne van Seeventer 
-Aanvraag: 09-01-2023 
-Oplevering: 26-01-2023 
+Naam: Sanne van Seeventer<br> 
+Aanvraag: 09-01-2023 <br>
+Oplevering: 26-01-2023 <br>
 Opdrachtgever: SPATwater
