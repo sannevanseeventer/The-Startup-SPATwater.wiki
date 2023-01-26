@@ -21,6 +21,9 @@ Over deze illustratie waren de mannen erg enthousiast en daarom ben ik deze verd
 
 ![SPATwater-4](https://user-images.githubusercontent.com/112857444/214818694-f50a76a7-750c-45e6-9c2a-aaf5bd2f867b.jpg)
 
+<br>
+<br>
+
 <h3> Breakdownschets </h3>
 <br>
 <br>
