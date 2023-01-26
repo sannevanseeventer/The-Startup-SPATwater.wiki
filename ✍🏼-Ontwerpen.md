@@ -1,4 +1,4 @@
-Toen ik de briefing van SPATwater had gekregen, had ik gelijk een leuk idee in mijn hoofd die ik meteen ben gaan schetsen. Ik ben begonnen met het schetsen van de homepage. Hier wilde ik heel graag een parallax in verwerken als de gebruiker scrollt. De website wordt een one page waar je scrollend doorheen kan navigeren. 
+Toen ik de briefing van SPATwater had gekregen, had ik gelijk een leuk idee in mijn hoofd die ik meteen ben gaan schetsen. Ik ben begonnen met het schetsen van de homepage. Hier wilde ik heel graag een parallax in verwerken als de gebruiker scrollt. De website wordt een one page waar je scrollend doorheen kan navigeren. Ik heb verschillende schetsen gemaakt voor mobile en desktop, breakdownschetsen, een userflow en digitale schetsen. 
 
 <h3> Schetsen </h3>
 Mijn eerste idee was een mooie illustratie van water met bergen, en als de gebruiker scrollt zakt de tekst naar beneden, schuiven de bergen in het water uit het scherm en zakt de tekst in de bodem. In de volgende schets zie je dit idee:
