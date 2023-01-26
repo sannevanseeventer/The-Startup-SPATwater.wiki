@@ -15,9 +15,11 @@ Mees van Milligen de Wit<br>
 m.vmilligen@spatwater.nl<br>
 0638089938
 <br>
+<br>
 Jesse Schoenmakers<br>
 j.schoenmakers@spatwater.nl<br>
 0631979105
+<br>
 <br>
 Timo van den Berg<br>
 t.vdberg@spatwater.nl<br>
