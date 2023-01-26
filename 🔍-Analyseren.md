@@ -61,10 +61,10 @@ Deze opdracht zal ik overdrie weken afronden en zal ongeveer 40uur per week in b
 <br>
 <br>
 
-<h4>Gebruikers van het eindresultaat<h4>
+<h4>Gebruikers van het eindresultaat</h4>
 De doelgroep zijn voornamelijk mensen die klimaatbewust leven en willen bijdragen aan een leefbare wereld voor de nieuwe generatie en de natuur. Leeftijd verschilt tussen jong en oud.
 <br>
 <br>
 
-<h4>Relatie met andere projecten<h4>
+<h4>Relatie met andere projecten</h4>
 SPATwater heeft geen samenwerkingen met andere partijen.
